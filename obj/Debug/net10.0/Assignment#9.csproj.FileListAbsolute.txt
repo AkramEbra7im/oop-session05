@@ -1,0 +1,16 @@
+D:\Route\Assignments\Assignment#9_sol\Assignment#9\bin\Debug\net10.0\Assignment#9.exe
+D:\Route\Assignments\Assignment#9_sol\Assignment#9\bin\Debug\net10.0\Assignment#9.deps.json
+D:\Route\Assignments\Assignment#9_sol\Assignment#9\bin\Debug\net10.0\Assignment#9.runtimeconfig.json
+D:\Route\Assignments\Assignment#9_sol\Assignment#9\bin\Debug\net10.0\Assignment#9.runtimeconfig.dev.json
+D:\Route\Assignments\Assignment#9_sol\Assignment#9\bin\Debug\net10.0\Assignment#9.dll
+D:\Route\Assignments\Assignment#9_sol\Assignment#9\bin\Debug\net10.0\Assignment#9.pdb
+D:\Route\Assignments\Assignment#9_sol\Assignment#9\obj\Debug\net10.0\Assignment#9.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route\Assignments\Assignment#9_sol\Assignment#9\obj\Debug\net10.0\Assignment#9.AssemblyInfoInputs.cache
+D:\Route\Assignments\Assignment#9_sol\Assignment#9\obj\Debug\net10.0\Assignment#9.AssemblyInfo.cs
+D:\Route\Assignments\Assignment#9_sol\Assignment#9\obj\Debug\net10.0\Assignment#9.csproj.CoreCompileInputs.cache
+D:\Route\Assignments\Assignment#9_sol\Assignment#9\obj\Debug\net10.0\Assignment#9.dll
+D:\Route\Assignments\Assignment#9_sol\Assignment#9\obj\Debug\net10.0\refint\Assignment#9.dll
+D:\Route\Assignments\Assignment#9_sol\Assignment#9\obj\Debug\net10.0\Assignment#9.pdb
+D:\Route\Assignments\Assignment#9_sol\Assignment#9\obj\Debug\net10.0\Assignment#9.genruntimeconfig.cache
+D:\Route\Assignments\Assignment#9_sol\Assignment#9\obj\Debug\net10.0\ref\Assignment#9.dll
+D:\Route\Assignments\Assignment#9_sol\Assignment#9\obj\Debug\net10.0\Assignme.CBDA53AC.Up2Date
